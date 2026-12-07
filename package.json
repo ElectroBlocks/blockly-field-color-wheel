@@ -1,6 +1,6 @@
 {
   "name": "blockly-field-color-wheel",
-  "version": "1.0.5",
+  "version": "2.0.0",
   "description": "A blockly color wheel / color picker.",
   "scripts": {
     "audit:fix": "blockly-scripts auditFix",
@@ -42,11 +42,10 @@
     "src"
   ],
   "devDependencies": {
-    "@blockly/dev-scripts": "^3.1.1",
-    "@blockly/dev-tools": "^7.1.8",
-    "@blockly/eslint-config": "^3.0.3",
-    "blockly": "^10.4.3",
-    "typescript": "^5.4.5"
+    "@blockly/dev-scripts": "^13.5.0",
+    "@blockly/dev-tools": "^13.5.0",
+    "blockly": "^13.5.0",
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
     "blockly": ">=3"
@@ -56,7 +55,7 @@
     "extends": "@blockly/eslint-config"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=24.0.0"
   },
   "browserslist": [
     "defaults",
@@ -64,6 +63,7 @@
     "IE_Mob 11"
   ],
   "dependencies": {
-    "@jaames/iro": "^5.5.1"
+    "@blockly/field-colour": "^13.5.0",
+    "@jaames/iro": "^5.5.2"
   }
 }

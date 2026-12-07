@@ -7,8 +7,9 @@
  * @fileoverview This color picker / wheel.
  */
 
-import { DropDownDiv, FieldColour, fieldRegistry } from "blockly";
+import { DropDownDiv, fieldRegistry } from "blockly";
 import iro from "@jaames/iro";
+import { FieldColour } from "@blockly/field-colour";
 
 /**
  * This is the class for the color wheel.

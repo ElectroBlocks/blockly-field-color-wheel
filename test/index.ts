@@ -8,9 +8,11 @@
  * @fileoverview Field test.
  */
 
-import { BlocklyOptions, Workspace, inject } from "blockly";
+import {  inject } from "blockly";
 import { generateFieldTestBlocks, createPlayground } from "@blockly/dev-tools";
 import "../src/index";
+import type { BlocklyOptions } from 'blockly';
+
 
 const toolbox = generateFieldTestBlocks("color_wheel", [
   {
@@ -30,7 +32,7 @@ const toolbox = generateFieldTestBlocks("color_wheel", [
  * @param {BlocklyOptions} options The Blockly options.
  * @return {WorkspaceSvg} The created workspace.
  */
-function createWorkspace(blocklyDiv, options) {
+function createWorkspace(blocklyDiv: HTMLElement, options: BlocklyOptions) {
   return inject(blocklyDiv, options);
 }
 
@@ -39,7 +41,7 @@ document.addEventListener("DOMContentLoaded", function () {
     toolbox,
   };
   createPlayground(
-    document.getElementById("root"),
+    document.getElementById("root") as HTMLElement,
     createWorkspace,
     defaultOptions
   );
